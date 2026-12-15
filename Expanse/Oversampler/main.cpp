@@ -3,7 +3,7 @@
 //  Resampler
 //
 //  Created by Andrew John Best on 4/8/16.
-//  Copyright © 2016 Blamsoft, Inc. All rights reserved.
+//  Copyright © 2016 Blamsoft, Inc. Released under the MIT License (see LICENSE).
 //
 
 #include <iostream>
